@@ -4,7 +4,7 @@ Upload a research article, journal paper, or other PDF, TXT, or Markdown documen
 
 ## App screenshot
 
-The app can answer questions about an uploaded journal article and show the supporting citations.
+It can answer questions about an uploaded journal article and show the supporting citations.
 
 ![Screenshot of the app answering a question about an uploaded journal article](screenshots/rag-app-demo.png)
 
