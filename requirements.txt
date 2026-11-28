@@ -1,0 +1,7 @@
+groq>=0.11
+fastembed>=0.3
+numpy>=1.24
+pypdf>=4.0
+python-dotenv>=1.0
+streamlit>=1.36
+pytest>=8.0
